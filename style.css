@@ -1,0 +1,8 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; background:linear-gradient(135deg,#e0c3fc,#8ec5fc); }
+.card { background:rgba(255,255,255,.85); padding:2rem; border-radius:24px; text-align:center; box-shadow:0 20px 50px rgba(0,0,0,.15); width:min(92vw,420px); }
+#display { font-size:3.2rem; font-weight:700; font-variant-numeric:tabular-nums; margin:1rem 0; }
+.buttons { display:flex; gap:.6rem; justify-content:center; }
+button { border:0; padding:.7rem 1.2rem; border-radius:999px; font-weight:600; cursor:pointer; background:#b388ff; color:#fff; }
+button:hover { filter:brightness(1.08); }
+#laps { text-align:left; max-height:180px; overflow:auto; }
